@@ -1,0 +1,23 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Sat, 05 Dec 2026 12:46:50 +0000
+Label: Wattdial
+Origin: Wattdial
+Suite: stable
+MD5Sum:
+ 7fe645660466861a07e636bc7a62f74e              140 Release
+ 6e1a7ed5c6996562692bfd42b0ff3ff7             1761 main/binary-amd64/Packages
+ 63fcdabd3a275a214f5f5b184881c1aa             1048 main/binary-amd64/Packages.gz
+SHA1:
+ aea573c91bf5bed4dc137ddd78864e8beaeb5d28              140 Release
+ 61a6d0f241a665d04faf681f99a40e5b0080c6f3             1761 main/binary-amd64/Packages
+ 49810177a67680cfa4ba7fec547d8d532a69630b             1048 main/binary-amd64/Packages.gz
+SHA256:
+ 651bc9b9516497d4847dc3d1ab88e4cab12c15209defb47528f0e33ff5c51fed              140 Release
+ 727094e2e8b6eee6c53eb42d4bdee00b069f8f7d0f1a60fec39dfbf87e93f570             1761 main/binary-amd64/Packages
+ afd5ee7653e17184fe177e2f94f97efccbe8514f4f88da0f2073c3f1b2d57200             1048 main/binary-amd64/Packages.gz
+SHA512:
+ ca18bc1f0524d69dceec6a1d24f04be27828d26f32d6ee203563d53a7c7900835a951148a893c6d16d98c07a7b44253033cd3952880828b440956a1b48aea7b1              140 Release
+ ceb750e420761e9015d834fb1637b54624ec2d550ebb1c378f4c65adf5b5ddc8375dfb135898d5917a2e9b4322edf33a824fe62cdd11983ee54b76651523becb             1761 main/binary-amd64/Packages
+ 63af262ca841d491b870245e8c5e41d96f794f570eb4cb07e5c536f081625b112d448281f7942a23575b5ac81ca1248aabda978a6b742a519c48d622361f6cc6             1048 main/binary-amd64/Packages.gz
