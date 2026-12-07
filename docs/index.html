@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wattdial: power profiles and dashboard for TLP</title>
+<meta name="description" content="Power profiles, Low Power Mode and a live dashboard for TLP on Linux laptops.">
+<style>
+  :root { --bg:#f6f9f8; --fg:#16201e; --card:#fff; --line:#d8e2e0; --accent:#0b6b61; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#101514; --fg:#e0e6e4; --card:#1a201f; --line:#2c3533; --accent:#82d5c8; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui, sans-serif; }
+  main { max-width:860px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:2.4rem; margin:0 0 4px; } h2 { margin-top:40px; }
+  a { color:var(--accent); }
+  img { max-width:100%; height:auto; border:1px solid var(--line); border-radius:10px; }
+  pre { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; overflow-x:auto; font-size:13px; }
+  .button { display:inline-block; background:var(--accent); color:var(--bg); padding:10px 18px; border-radius:8px; text-decoration:none; font-weight:600; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Wattdial</h1>
+  <p>Power profiles, Low Power Mode and a live dashboard for TLP on Linux laptops.</p>
+  <p><a class="button" href="https://github.com/4mm-ar/wattdial/releases/latest">Download the .deb</a></p>
+  <img src="screenshots/01-dashboard.png" width="1920" height="1020" alt="Wattdial dashboard showing battery, power draw, CPU and temperature">
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Four power profiles, from Ultra power saving to Performance, plus custom ones</li>
+    <li>Low Power Mode, and automatic switching by power source or running application</li>
+    <li>Battery charge limits, history charts and a Power Doctor</li>
+    <li>A panel applet for Cinnamon</li>
+  </ul>
+
+  <h2>Install with automatic updates</h2>
+<pre><code>sudo install -d -m 0755 /usr/share/keyrings
+curl -fsSL https://4mm-ar.github.io/wattdial/wattdial.gpg | sudo tee /usr/share/keyrings/wattdial.gpg &gt;/dev/null
+echo "deb [signed-by=/usr/share/keyrings/wattdial.gpg] https://4mm-ar.github.io/wattdial/apt stable main" | sudo tee /etc/apt/sources.list.d/wattdial.list
+sudo apt update &amp;&amp; sudo apt install wattdial</code></pre>
+  <p>Then open Wattdial and press <strong>Install profiles</strong> once.</p>
+  <p>Signing key fingerprint: <code>0918 3FF9 D9B9 3812 4AAB D198 6CFE 58C8 FC72 CF32</code></p>
+
+  <h2>Requirements</h2>
+  <p>Linux Mint 22 / Ubuntu 24.04 or newer, 64-bit, with TLP 1.5 or newer. Developed and tested on one laptop
+     (ThinkPad T14s Gen 2i, Linux Mint 22.3 Cinnamon).</p>
+
+  <p><a href="https://github.com/4mm-ar/wattdial">Full description and screenshots</a> &middot;
+     <a href="https://github.com/4mm-ar/wattdial/issues">Report a problem</a> &middot;
+     <a href="https://github.com/4mm-ar/wattdial/blob/main/LICENSE">Licence</a></p>
+  <p><small>Freeware, closed source. An independent project, not affiliated with or endorsed by the TLP project.</small></p>
+</main>
+</body>
+</html>
